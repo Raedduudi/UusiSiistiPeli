@@ -161,12 +161,12 @@ TextureImporter:
       name: New Piskel (9)_0
       rect:
         serializedVersion: 2
-        x: 5
-        y: 602
-        width: 176
-        height: 152
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 576
+        width: 192
+        height: 192
+      alignment: 1
+      pivot: {x: 0, y: 1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -183,12 +183,12 @@ TextureImporter:
       name: New Piskel (9)_1
       rect:
         serializedVersion: 2
-        x: 197
-        y: 602
-        width: 56
-        height: 71
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 192
+        y: 576
+        width: 192
+        height: 192
+      alignment: 1
+      pivot: {x: 0, y: 1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -205,12 +205,12 @@ TextureImporter:
       name: New Piskel (9)_2
       rect:
         serializedVersion: 2
-        x: 224
-        y: 608
-        width: 155
-        height: 143
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 384
+        y: 576
+        width: 192
+        height: 192
+      alignment: 1
+      pivot: {x: 0, y: 1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -227,12 +227,12 @@ TextureImporter:
       name: New Piskel (9)_3
       rect:
         serializedVersion: 2
-        x: 389
-        y: 599
-        width: 56
-        height: 71
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 384
+        width: 192
+        height: 192
+      alignment: 1
+      pivot: {x: 0, y: 1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -249,12 +249,12 @@ TextureImporter:
       name: New Piskel (9)_4
       rect:
         serializedVersion: 2
-        x: 416
-        y: 614
-        width: 160
-        height: 146
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 192
+        y: 384
+        width: 192
+        height: 192
+      alignment: 1
+      pivot: {x: 0, y: 1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -271,12 +271,12 @@ TextureImporter:
       name: New Piskel (9)_5
       rect:
         serializedVersion: 2
-        x: 32
-        y: 416
-        width: 155
-        height: 161
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 384
+        y: 384
+        width: 192
+        height: 192
+      alignment: 1
+      pivot: {x: 0, y: 1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -293,12 +293,12 @@ TextureImporter:
       name: New Piskel (9)_6
       rect:
         serializedVersion: 2
-        x: 224
-        y: 410
-        width: 152
-        height: 161
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 192
+        width: 192
+        height: 192
+      alignment: 1
+      pivot: {x: 0, y: 1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -315,12 +315,12 @@ TextureImporter:
       name: New Piskel (9)_7
       rect:
         serializedVersion: 2
-        x: 416
-        y: 410
-        width: 140
-        height: 149
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 192
+        y: 192
+        width: 192
+        height: 192
+      alignment: 1
+      pivot: {x: 0, y: 1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -337,12 +337,12 @@ TextureImporter:
       name: New Piskel (9)_8
       rect:
         serializedVersion: 2
-        x: 503
-        y: 521
-        width: 62
-        height: 53
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 384
+        y: 192
+        width: 192
+        height: 192
+      alignment: 1
+      pivot: {x: 0, y: 1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -359,12 +359,12 @@ TextureImporter:
       name: New Piskel (9)_9
       rect:
         serializedVersion: 2
-        x: 5
-        y: 410
-        width: 56
-        height: 71
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 0
+        width: 192
+        height: 192
+      alignment: 1
+      pivot: {x: 0, y: 1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -377,143 +377,11 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
-    - serializedVersion: 2
-      name: New Piskel (9)_10
-      rect:
-        serializedVersion: 2
-        x: 197
-        y: 419
-        width: 56
-        height: 71
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 685a96209d08b1490800000000000000
-      internalID: -7774478662188292730
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: New Piskel (9)_11
-      rect:
-        serializedVersion: 2
-        x: 389
-        y: 425
-        width: 56
-        height: 71
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: fa0d84d2d1ad0bc70800000000000000
-      internalID: 8984921075452793007
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: New Piskel (9)_12
-      rect:
-        serializedVersion: 2
-        x: 5
-        y: 218
-        width: 176
-        height: 167
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6d189c3c7cac8faa0800000000000000
-      internalID: -6126924333705494058
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: New Piskel (9)_13
-      rect:
-        serializedVersion: 2
-        x: 197
-        y: 212
-        width: 176
-        height: 158
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: adb0249a55fcac540800000000000000
-      internalID: 5029059900731427802
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: New Piskel (9)_14
-      rect:
-        serializedVersion: 2
-        x: 389
-        y: 206
-        width: 187
-        height: 155
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: cb2d0d5bfa4fc4470800000000000000
-      internalID: 8380342042136466108
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: New Piskel (9)_15
-      rect:
-        serializedVersion: 2
-        x: 5
-        y: 8
-        width: 185
-        height: 164
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e858d0f15360648b0800000000000000
-      internalID: -5168436697137052274
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 887e7399d1b7c44e3b154f9b42c366c9
     internalID: 0
     vertices: []
     indices: 
@@ -521,16 +389,14 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceOnImport
+        value: False
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":4.0},"gridSpriteSize":{"x":192.0,"y":192.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.0,"y":1.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":1,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       New Piskel (9)_0: -6665356834582444394
       New Piskel (9)_1: -1496058259235209497
-      New Piskel (9)_10: -7774478662188292730
-      New Piskel (9)_11: 8984921075452793007
-      New Piskel (9)_12: -6126924333705494058
-      New Piskel (9)_13: 5029059900731427802
-      New Piskel (9)_14: 8380342042136466108
-      New Piskel (9)_15: -5168436697137052274
       New Piskel (9)_2: -960967852183714187
       New Piskel (9)_3: 4244660540284774351
       New Piskel (9)_4: -3565788305858849353
