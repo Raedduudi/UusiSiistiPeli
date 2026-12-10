@@ -173,7 +173,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Cyberpsychosis_0: -3623002055167089844
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
